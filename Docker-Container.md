@@ -1,4 +1,4 @@
-## Generacion de Docker container con Dcokerfile
+## Generacion de Docker container con Dokerfile
 
 Para generar el container con Docker simplemente se debe ejecutar `sudo docker build -t "ubuntu:radar-cmd" .
 ` en el directorio donde se encuentra el archivo Dockerfile `radar-cmd/docker`.
