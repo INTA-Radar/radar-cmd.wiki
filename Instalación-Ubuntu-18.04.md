@@ -1,3 +1,7 @@
+## Instalación
+
+La instalación se encuentra documentada con el archivo Dockerfile el cual indica la secuencia de comandos a ejecutar para lograr el entorno necesario donde radar-cmd funciona correctamente.
+
 ## Problemas con instalación de GDAL
 
 Si la importación de la librería GDAL de python (import gdal) trae problemas de dependencias no encontradas , es decir, libreras linkeadas que no se encuentran una posible solución es eliminar la instalación del SO de gdal por completo y volver a instalar. 
