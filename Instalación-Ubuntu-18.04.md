@@ -1,6 +1,6 @@
 ## Instalación
 
-La instalación se encuentra documentada con el archivo [Dockerfile](https://github.com/INTA-Radar/radar-cmd/wiki/Docker-Container#generacion-de-docker-container-con-dcokerfile) el cual indica la secuencia de comandos a ejecutar para lograr el entorno necesario donde radar-cmd funciona correctamente.
+La instalación se encuentra documentada con el archivo [Dockerfile](https://github.com/INTA-Radar/radar-cmd/wiki/Docker-Container#generacion-de-docker-container-con-dokerfile) el cual indica la secuencia de comandos a ejecutar para lograr el entorno necesario donde radar-cmd funciona correctamente.
 
 ## Problemas con instalación de GDAL
 
